@@ -1,1 +1,11 @@
-hi
+##### project management
+- [ ] delete/change the old files from `asciiworld`
+- [ ] review the xmind project file and revise/remake accordingly
+- [ ] consider making a to-do list for major goals, or use the xmind document for that also
+
+##### universe
+- [ ] create a description of the game's universe
+
+##### code
+- [ ] finish the viewport changes started in times immemorial
+- [ ] actually represent the player location with the `@` instead of stamping it on the middle of the viewport
