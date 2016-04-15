@@ -1,4 +1,4 @@
-Welcome to the votsod wiki!
+##### Welcome to the votsod wiki!
 
 Currently this wiki will contain notes, to-dos and the like, organised without the goal to make it understandable to anyone outside of the project... sorry.
 
