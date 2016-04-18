@@ -1,5 +1,5 @@
 ## Menu
 - [[Home]]
-- [[Notes]]
+- [[Glossary]]
   - [[World]]
 - [[TODO]]
