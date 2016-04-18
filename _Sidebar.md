@@ -2,4 +2,5 @@
 - [[Home]]
 - [[Glossary]]
   - [[World]]
+  - [[Bestiary]]
 - [[TODO]]
