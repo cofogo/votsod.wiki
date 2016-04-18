@@ -12,4 +12,5 @@ God has redeemed those humans, that would accept redemption, through the God's o
 ##### Demon / Unclean Spirit
 - Allegiance: Lucifer
 - Existence: spirit
-- Description: TODO
+- Description: Demons are unclean spirits, they delight in wickedness and seek to spread their filth, they are malicious spirits fighting against the servants of God for the souls of humans. A demon, having no carnal body, will be looking for a human to poses in order to have a body to commit wickedness with.  
+Demons vary in appearance and ability. Spiritual principalities consist of Demons organised by rank.
