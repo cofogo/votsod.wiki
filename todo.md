@@ -1,4 +1,6 @@
 ##### project management
+###### file overhaul
+- [ ] restructure source files, create new makefile, consider moving to kDevelop or away from IDE's
 - [ ] delete/change the old files from `asciiworld`
 - [ ] review the xmind project file and revise/remake accordingly
 - [ ] consider making a to-do list for major goals, or use the xmind document for that also
