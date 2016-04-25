@@ -1,8 +1,10 @@
 ##### project management
+- [ ] design engine core
+
 ###### file overhaul
-- [ ] restructure source files, create new makefile, consider moving to kDevelop or away from IDE's
-- [ ] delete/change/rename the old files from `asciiworld`
-- [ ] review the xmind project file and revise/remake accordingly
+- [x] restructure source files, create new makefile, consider moving to kDevelop or away from IDE's
+- [x] delete/change/rename the old files from `asciiworld`
+- [x] review the xmind project file and revise/remake accordingly
 - [ ] consider making a to-do list for major goals, or use the xmind document for that also
 
 ##### universe
