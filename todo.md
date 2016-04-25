@@ -1,4 +1,4 @@
-##### project management
+#### project management
 - [ ] design engine core
 
 ###### file overhaul
@@ -7,9 +7,9 @@
 - [x] review the xmind project file and revise/remake accordingly
 - [ ] consider making a to-do list for major goals, or use the xmind document for that also
 
-##### universe
+#### universe
 - [ ] create a description of the game's universe
 
-##### code
+#### code
 - [ ] finish the viewport changes started in times immemorial
 - [ ] actually represent the player location with the `@` instead of stamping it on the middle of the viewport
